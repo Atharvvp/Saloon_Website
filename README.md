@@ -1,4 +1,4 @@
-# ✨ Luxe Salon Website
+# ✨ Salon Website
 
 A modern **salon booking website** built using **HTML, CSS, JavaScript, PHP, and MySQL**.
 
@@ -29,10 +29,6 @@ Open in browser:
 ```bash
 http://localhost/Saloon1/
 ```
-
-## 📸 Preview
-
-*(Add screenshots here)*
 
 ## 👨‍💻 Purpose
 
